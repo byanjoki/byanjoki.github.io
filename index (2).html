@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Byan Joki Store</title>
+<style>
+*{box-sizing:border-box;font-family:Arial,sans-serif}
+body{margin:0;min-height:100vh;color:#fff;background:linear-gradient(135deg,#1b1035,#3b1470 45%,#7a1e00);padding:20px}
+.card{max-width:520px;margin:auto;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:28px;padding:24px;backdrop-filter:blur(14px)}
+h1{text-align:center;margin:8px 0;font-size:34px}
+.sub{text-align:center;opacity:.9}
+.paket{background:rgba(255,255,255,.16);border-radius:20px;padding:16px;margin:14px 0;display:flex;justify-content:space-between;align-items:center}
+.harga{font-size:22px;font-weight:bold;color:#ffd166}
+label{display:block;margin-top:14px;font-weight:bold}
+input,select{width:100%;padding:14px;border-radius:14px;border:0;margin-top:6px;font-size:16px}
+button{width:100%;padding:16px;border:0;border-radius:18px;margin-top:18px;font-size:18px;font-weight:bold;background:#ff7a00;color:#fff}
+.small{font-size:13px;opacity:.85;text-align:center;margin-top:14px;line-height:1.5}
+</style></head><body>
+<div class="card">
+<div style="text-align:center;font-size:54px">🔥</div>
+<h1>BYAN JOKI STORE</h1>
+<p class="sub">Joki Roblox • Map Bebas • AFK</p>
+<div class="paket"><span>AFK 12 Jam</span><span class="harga">Rp8.000</span></div>
+<div class="paket"><span>AFK 1 Hari</span><span class="harga">Rp15.000</span></div>
+<div class="paket"><span>AFK 3 Hari</span><span class="harga">Rp40.000</span></div>
+<div class="paket"><span>AFK 7 Hari</span><span class="harga">Rp90.000</span></div>
+<label>Nama kamu</label><input id="nama" placeholder="Nama pembeli">
+<label>Username Roblox</label><input id="user" placeholder="Username saja, jangan password">
+<label>Nama map</label><input id="map" placeholder="Map bebas, tulis di sini">
+<label>Pilih paket</label>
+<select id="paket"><option>AFK 12 Jam - Rp8.000</option><option selected>AFK 1 Hari - Rp15.000</option><option>AFK 3 Hari - Rp40.000</option><option>AFK 7 Hari - Rp90.000</option></select>
+<button onclick="order()">Copy Order</button>
+<p class="small">Pencet Copy Order, terus kirim teksnya ke admin Byan.<br>
+Pembayaran tanya admin: DANA / OVO / GoPay / QRIS.<br>
+Ada promo 10% untuk yang punya kode dari admin.<br>
+<b>Jangan kirim password / OTP ke siapa pun.</b></p>
+</div>
+<script>
+function order(){
+ const t=`Halo Byan, aku mau order joki\nNama: ${nama.value}\nUsername Roblox: ${user.value}\nMap: ${map.value}\nPaket: ${paket.value}`;
+ navigator.clipboard.writeText(t).then(()=>alert('Order sudah dicopy, kirim ke admin Byan ya'));
+}
+</script></body></html>
